@@ -16,6 +16,10 @@
   - GEN-SIM , FEVTDBUGHLT , AODSIM  
   - has `generator` saved 
   - location : _[T3_TIFR]_ `/home/athachay/t3store3/data/store/mc/CMSSW_11_2_0_pre10/DoubleMuon` 
+- Single Muon with a Single Photon in the cone of deltaR 1.4
+  - pT of Muon [40,70] , eta  of Muon [-2.5,2.5]
+  - pT of Gamma [0.45*,60] , eta  of Gamma [-3.0,3.0]
+  - deltaR(Mu,Gamma) [0.0,1.2]
 
 
 
