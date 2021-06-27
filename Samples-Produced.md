@@ -1,4 +1,4 @@
-## Signal Samples
+## Signal/Background Samples
 - BsToMuMuGamma
   - DaughterIDs = cms.untracked.vint32(13, -13, 22),
   - MaxEta = cms.untracked.vdouble(2.5, 2.5, 4.0),
