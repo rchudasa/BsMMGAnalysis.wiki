@@ -1,6 +1,4 @@
-# TODO List
 
-- [TODO List](#todo-list)
 - [Trigger Development](#trigger-development)
 - [Snowmass](#snowmass)
 - [RUN2](#run2)
