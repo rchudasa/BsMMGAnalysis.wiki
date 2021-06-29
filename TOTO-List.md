@@ -1,0 +1,21 @@
+# TODO List
+
+- [TODO List](#todo-list)
+- [Trigger Development](#trigger-development)
+- [Snowmass](#snowmass)
+- [RUN2](#run2)
+- [RUN3](#run3)
+
+# Trigger Development
+ - HLT 
+  - Validation and Tuning of the EGamma Part in the trigger path   [_ongoing_]
+  - Timing, Rate and Efficiency [_next priority_]
+# Snowmass
+ - Delphis Parametrization for low pT photons
+ - Central MC Production 
+# RUN2
+ - Moving to the BMMG Framework
+   - Porting the BMMG Feramework to AOD ??
+# RUN3
+ - Trying out Analysis with the PFCandidates in AOD.
+ - **Adding PFClusters of interest around dimuons into the MiniAOD Framework [ AUGUST , _high Priority_]** 
