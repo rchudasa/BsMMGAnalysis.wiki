@@ -8,6 +8,7 @@ List of double muon trigger from above menu with lower thresholds 2018, the foll
   - HLT_DoubleMu4_3_Jpsi_v
   - HLT_DoubleMu4_Jpsi_Displaced_v
   - HLT_DoubleMu4_LowMassNonResonantTrk_Displaced_v
+  - HLT_DoubleMu4_PsiPrimeTrk_Displaced_v
 
 - 2017
   - HLT_Dimuon0_Jpsi3p5_Muon2_v
@@ -15,6 +16,8 @@ List of double muon trigger from above menu with lower thresholds 2018, the foll
   - HLT_DoubleMu4_3_Jpsi_Displaced_v
   - HLT_DoubleMu4_Jpsi_Displaced_v
   - HLT_DoubleMu4_LowMassNonResonantTrk_Displaced_v
+  - HLT_DoubleMu4_PsiPrimeTrk_Displaced_v
+  - HLT_Dimuon0_LowMass_L1_TM530_v
 
 - 2016
   - HLT_Dimuon0_Jpsi_Muon_v
@@ -22,6 +25,7 @@ List of double muon trigger from above menu with lower thresholds 2018, the foll
   - HLT_DoubleMu4_3_Jpsi_Displaced_v
   - HLT_DoubleMu4_JpsiTrk_Displaced_v 
   - HLT_DoubleMu4_LowMassNonResonantTrk_Displaced_v
+  - HLT_DoubleMu4_PsiPrimeTrk_Displaced_v
 
 # Whether to use direct photon or converted photon?
 
