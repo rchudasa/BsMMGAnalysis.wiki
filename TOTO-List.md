@@ -12,6 +12,7 @@
  - Delphis Parametrization for low pT photons
  - Central MC Production 
 # RUN2
+ - [RUN2 Strategy](https://github.com/rchudasa/BsMMGAnalysis/wiki/Run-2-analysis-strategy)
  - Moving to the BMMG Framework
    - Porting the BMMG Feramework to AOD ??
 # RUN3
