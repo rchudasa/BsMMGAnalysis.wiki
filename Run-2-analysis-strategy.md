@@ -39,5 +39,6 @@ List of double muon trigger from above menu with lower thresholds 2018, the foll
 
 # Train the BDT for various invariant mass ranges 
 
+# In parallel, Ruchi should study the photon fake rate from pi zero and QCD jets at low pT
 
 
