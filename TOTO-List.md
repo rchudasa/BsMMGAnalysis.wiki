@@ -7,6 +7,9 @@
 # Trigger Development
  - HLT 
   - Validation and Tuning of the EGamma Part in the trigger path   [_ongoing_]
+    - Added the reconstruction scheme
+    - **Need to sort out PhotonID at HLT / offline [_schedule chat with sam, shilpi, soham etc ?? _]**
+
   - Timing, Rate and Efficiency [_next priority_]
 # Snowmass
  - Delphis Parametrization for low pT photons
