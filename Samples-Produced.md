@@ -21,5 +21,9 @@
   - pT of Gamma [0.45*,60] , eta  of Gamma [-3.0,3.0]
   - deltaR(Mu,Gamma) [0.0,1.2]
 
-
+## Ntuples
+- For [BsToMuMuGamma_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-evtgen-pythia8](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMuGamma_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-evtgen-pythia8%2FRunIIAutumn18DRPremix-102X_upgrade2018_realistic_v15-v1%2FAODSIM&instance=prod/global)
+  - `/eos/cms/store/group/phys_heavyions/rchudasa/lowPT_photonReco/BsToMuMuGamma_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-evtgen-pythia8/ntuples_mmg_PVInfo`
+- For [BsToMuMu_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen]()
+  - `/eos/cms/store/group/phys_heavyions/rchudasa/lowPT_photonReco/BsToMuMu_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen/ntuples_mm_PVInfo`
 
