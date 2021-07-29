@@ -1,6 +1,6 @@
 # Bs To Mu Mu Gamma Analysis
 
-Startegy :
+## Startegy :
 - Ntuplize the AOD files
   - Need the data of the vertexing of dimuon candidates
   - Need info of all the photon collection 
@@ -12,3 +12,7 @@ Startegy :
 - Recalculate the primary vertex of interest
 - Select the photon comaptable with the SV
 - TADA !! u have Bs To Mu Mu Gamma!! :) :) 
+
+## Important Links
+- BMM5 [Twiki](https://twiki.cern.ch/twiki/bin/viewauth/CMS/Bmm5)
+- BMM5 [GitRepo](https://github.com/drkovalskyi/Bmm5)
