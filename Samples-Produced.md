@@ -22,8 +22,14 @@
   - deltaR(Mu,Gamma) [0.0,1.2]
 
 ## Ntuples
-- For [BsToMuMuGamma_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-evtgen-pythia8](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMuGamma_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-evtgen-pythia8%2FRunIIAutumn18DRPremix-102X_upgrade2018_realistic_v15-v1%2FAODSIM&instance=prod/global)  [ BsToMuMuGammaNTuplizer ] 
-  - `/eos/cms/store/group/phys_heavyions/rchudasa/lowPT_photonReco/BsToMuMuGamma_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-evtgen-pythia8/ntuples_mmg_PVInfo`
-- For [BsToMuMu_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMu_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen%2FRunIIAutumn18DRPremix-102X_upgrade2018_realistic_v15-v1%2FAODSIM&instance=prod/global) [ BsToMuMuGammaNTuplizer ]
-  - `/eos/cms/store/group/phys_heavyions/rchudasa/lowPT_photonReco/BsToMuMu_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen/ntuples_mm_PVInfo`
+### Run II
+- For [BsToMuMuGamma_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-evtgen-pythia8](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMuGamma_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-evtgen-pythia8%2FRunIIAutumn18DRPremix-102X_upgrade2018_realistic_v15-v1%2FAODSIM&instance=prod/global)   
+  - _**BsToMuMuGammaNTuplizer**_ `/eos/cms/store/group/phys_heavyions/rchudasa/lowPT_photonReco/BsToMuMuGamma_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-evtgen-pythia8/ntuples_mmg_PVInfo`
+- For [BsToMuMu_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMu_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen%2FRunIIAutumn18DRPremix-102X_upgrade2018_realistic_v15-v1%2FAODSIM&instance=prod/global)
+  - _**BsToMuMuGammaNTuplizer**_ `/eos/cms/store/group/phys_heavyions/rchudasa/lowPT_photonReco/BsToMuMu_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen/ntuples_mm_PVInfo`
 
+### Run III
+
+- For [BsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_14TeV-pythia8-evtgen](https://dmytro.web.cern.ch/dmytro/cmsprodmon/workflows.php?prep_id=task_TSG-Run3Winter21GS-00096)
+  - _**BsToMuMuGammaNTuplizer**_ : `http://se01.indiacms.res.in/dpm/indiacms.res.in/home/cms/store/user/athachay/BsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_14TeV-pythia8-evtgen/`
+  - _**BMM5 NTuplizer**_ : `/home/athachay/t3store3/data/store/mc/CMSSW_11_2_2_patch1/BsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_14TeV-pythia8-evtgen/Ntuples/Bmm5`
