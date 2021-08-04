@@ -25,8 +25,13 @@
 ### Run II
 - For [BsToMuMuGamma_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-evtgen-pythia8](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMuGamma_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-evtgen-pythia8%2FRunIIAutumn18DRPremix-102X_upgrade2018_realistic_v15-v1%2FAODSIM&instance=prod/global)   
   - _**BsToMuMuGammaNTuplizer**_ `/eos/cms/store/group/phys_heavyions/rchudasa/lowPT_photonReco/BsToMuMuGamma_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-evtgen-pythia8/ntuples_mmg_PVInfo`
+
 - For [BsToMuMu_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMu_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen%2FRunIIAutumn18DRPremix-102X_upgrade2018_realistic_v15-v1%2FAODSIM&instance=prod/global)
   - _**BsToMuMuGammaNTuplizer**_ `/eos/cms/store/group/phys_heavyions/rchudasa/lowPT_photonReco/BsToMuMu_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen/ntuples_mm_PVInfo`
+
+- For [/Charmonium/Run2018A-12Nov2019_UL2018_rsb-v1/AOD](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FCharmonium%2FRun2018A-12Nov2019_UL2018_rsb-v1%2FAOD&instance=prod/global)
+  - _**BsToMuMuGammaNTuplizer**_ `http://se01.indiacms.res.in/dpm/indiacms.res.in/home/cms/store/user/athachay/BsToMuMuGamma/Run2Studies/BsToMuMuGammaNtuples/Charmonium/crab_charmonium2018A_ntuplizer` 
+  - _**BMM5 NTuplizer**_ `/eos/cms/store/group/phys_bphys/bmm/bmm5/NanoAOD/516/Charmonium+Run2018A-12Nov2019_UL2018_rsb-v1+MINIAOD`
 
 ### Run III
 
