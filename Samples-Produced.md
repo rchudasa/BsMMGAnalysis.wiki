@@ -1,4 +1,12 @@
 ## Signal/Background Samples
+### Run II
+### Run III
+- BsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen (_Private MC_ GT : XX)
+  - [GEN-SIM](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen%2Fathachay-crab_bs2mmg_gensim-1938d46c4962eb011d9697d6940c0213%2FUSER&instance=prod/phys03)
+  - [DIGI-RAW](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen%2Fathachay-crab_bs2mmg_DigiRaw-e883a391f51bce07095a9ce0ff860c5b%2FUSER&instance=prod/phys03) 
+  - [RECO]() [MiniAOD]()
+
+
 - BsToMuMuGamma
   - DaughterIDs = cms.untracked.vint32(13, -13, 22),
   - MaxEta = cms.untracked.vdouble(2.5, 2.5, 4.0),
@@ -8,7 +16,7 @@
   - has `generator` saved 
   - location : _[T3_TIFR]_ `/home/athachay/t3store3/data/store/mc/CMSSW_11_2_0_pre10/BsToMuMuGamma_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-evtgen-pythia8/`
 
-## Particle Gun Samples
+### Particle Gun Samples
 - Double Muon Flat pT 
   - CMSSW_11_2_0_pre10
   - eta [-2.6,2.7] , pt [1.0 , 30.0]
@@ -38,3 +46,4 @@
 - For [BsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_14TeV-pythia8-evtgen](https://dmytro.web.cern.ch/dmytro/cmsprodmon/workflows.php?prep_id=task_TSG-Run3Winter21GS-00096)
   - _**BsToMuMuGammaNTuplizer**_ : `http://se01.indiacms.res.in/dpm/indiacms.res.in/home/cms/store/user/athachay/BsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_14TeV-pythia8-evtgen/`
   - _**BMM5 NTuplizer**_ : `/home/athachay/t3store3/data/store/mc/CMSSW_11_2_2_patch1/BsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_14TeV-pythia8-evtgen/Ntuples/Bmm5`
+
