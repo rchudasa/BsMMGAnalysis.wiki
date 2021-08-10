@@ -1,17 +1,20 @@
 ## Signal/Background Samples 
 ### Run II
+- BsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen (_Private MC_ GT : 106X_upgrade2018_realistic_v16_L1v1 )
+  - [GEN-SIM](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen%2Fathachay-crab_bmmg_RunIISummer20UL18GENSIM-3bc1c59c73d03ee69576bd9aa822da9b%2FUSER&instance=prod/phys03)
+  - [DIGI-RAW](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen%2Fathachay-crab_bs2mmg_DigiRawRun2UL18-9adadcc17762fca403271264a38b5935%2FUSER&instance=prod/phys03)  ,  [HLT](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen%2Fathachay-crab_bs2mmg_HLTRun2UL18-b403a189a2d057e62e59ed092120c7f4%2FUSER&instance=prod/phys03)
+  - [RECO](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen%2Fathachay-crab_bs2mmg_PatRun2UL18-1fc3ecee7c51c31cd349cc9364673796%2FUSER&instance=prod/phys03) 
+  - [MiniAOD](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen%2Fathachay-crab_bs2mmg_RecoRun2UL18-30c2008a2fc4ea0206d76ce8a5759bfe%2FUSER&instance=prod/phys03)
 ### Run III
-- BsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen (_Private MC_ GT : XX)
+- BsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen (_Private MC_ GT : 112X_mcRun3_2021_realistic_v16 )
   - [GEN-SIM](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen%2Fathachay-crab_bs2mmg_gensim-1938d46c4962eb011d9697d6940c0213%2FUSER&instance=prod/phys03)
   - [DIGI-RAW](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen%2Fathachay-crab_bs2mmg_DigiRaw-e883a391f51bce07095a9ce0ff860c5b%2FUSER&instance=prod/phys03) 
-  - [RECO]() [MiniAOD]()
+  - [RECO](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen%2Fathachay-crab_bs2mmg_Run3RecoV2withEI-c14183ae4b9a18afa903d5b3117c46f0%2FUSER&instance=prod/phys03) 
+  - [MiniAOD](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FBsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_13TeV-pythia8-evtgen%2Fathachay-crab_bs2mmg_Run3PAT-49e3c8b4e695ea253daa0a9ca234161e%2FUSER&instance=prod/phys03)
 
 
-- BsToMuMuGamma
-  - DaughterIDs = cms.untracked.vint32(13, -13, 22),
-  - MaxEta = cms.untracked.vdouble(2.5, 2.5, 4.0),
-  - MinEta = cms.untracked.vdouble(-2.5, -2.5, -4.0),
-  - MinPt = cms.untracked.vdouble(3.5, 3.5, 1.0), 
+- BsToMuMuGamma  ( _for HLT Debug Studies_ )
+  - DaughterIDs = cms.untracked.vint32(13, -13, 22), MaxEta = cms.untracked.vdouble(2.5, 2.5, 4.0), MinEta = cms.untracked.vdouble(-2.5, -2.5, -4.0), MinPt = cms.untracked.vdouble(3.5, 3.5, 1.0),
   - GEN-SIM , FEVTDBUGHLT 
   - has `generator` saved 
   - location : _[T3_TIFR]_ `/home/athachay/t3store3/data/store/mc/CMSSW_11_2_0_pre10/BsToMuMuGamma_BMuonFilter_SoftQCDnonD_TuneCP5_13TeV-evtgen-pythia8/`
@@ -24,10 +27,6 @@
   - GEN-SIM , FEVTDBUGHLT , AODSIM  
   - has `generator` saved 
   - location : _[T3_TIFR]_ `/home/athachay/t3store3/data/store/mc/CMSSW_11_2_0_pre10/DoubleMuon` 
-- Single Muon with a Single Photon in the cone of deltaR 1.4
-  - pT of Muon [40,70] , eta  of Muon [-2.5,2.5]
-  - pT of Gamma [0.45*,60] , eta  of Gamma [-3.0,3.0]
-  - deltaR(Mu,Gamma) [0.0,1.2]
 
 ## Ntuples
 ### Run II
