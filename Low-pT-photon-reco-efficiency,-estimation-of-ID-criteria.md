@@ -6,6 +6,7 @@
   - [AODSIM Dataset](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FSinglePhotonFlatPt1To20_GENSIM_Run2018%2Frchudasa-crab_SinglePhotonFlatPt1To20_default_RecoAOD_Run2018-648c701074ba72c4e16eb15dae8f7a8f%2FUSER&instance=prod/phys03)
   - For low pT threshold customization checkout the https://github.com/rchudasa/Bs2MuMuGamma repo. 
      - [AODSIM Dataset](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FSinglePhotonFlatPt1To20_GENSIM_Run2018%2Frchudasa-crab_SinglePhotonFlatPt1To20_RecoAOD_Run2018-d48d3ae33a83287d507e004307cac9d6%2FUSER&instance=prod/phys03)
-
+- ### Flat pT electron sample 
+  - GEN-SIM : [/DoubleElectronFlatPt1To20_GENSIM_Run2018/rchudasa-crab_DoubleElectronFlatPt1To20_GENSIM_Run2018-ac9673766c1aec8e2155fea161b26af7/USER](https://cmsweb.cern.ch/das/request?input=%2FDoubleElectronFlatPt1To20_GENSIM_Run2018%2Frchudasa-crab_DoubleElectronFlatPt1To20_GENSIM_Run2018-ac9673766c1aec8e2155fea161b26af7%2FUSER&instance=prod%2Fphys03)
      
 
