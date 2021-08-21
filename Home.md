@@ -16,3 +16,6 @@
 ## Important Links
 - BMM5 [Twiki](https://twiki.cern.ch/twiki/bin/viewauth/CMS/Bmm5)
 - BMM5 [GitRepo](https://github.com/drkovalskyi/Bmm5)
+
+## Presentation and related referances
+- [Low pT photons study](https://indico.cern.ch/event/1036976/contributions/4354186/attachments/2241138/3799903/lowpt_photon_PFMeeting_070521.pdf), PF Meeting, 7th May 2021
