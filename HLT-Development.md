@@ -1,1 +1,0 @@
-# High Level Trigger Development for Run 3
