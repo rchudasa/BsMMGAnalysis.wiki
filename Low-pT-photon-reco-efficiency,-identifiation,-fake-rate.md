@@ -15,6 +15,6 @@
   - AOD: [/DoublePi0FlatPt1To20_GENSIM_Run2018_correctEta/rchudasa-crab_DoublePi0FlatPt1To20_RecoAOD_Run2018_correctEta-648c701074ba72c4e16eb15dae8f7a8f/USER](https://cmsweb.cern.ch/das/request?input=%2FDoublePi0FlatPt1To20_GENSIM_Run2018_correctEta%2Frchudasa-crab_DoublePi0FlatPt1To20_RecoAOD_Run2018_correctEta-648c701074ba72c4e16eb15dae8f7a8f%2FUSER&instance=prod%2Fphys03)
 
 - ### QCD sample used for fake rate estimation
-      We use officially produced AOD samples from pT 15-170 GeV for fake rate estimation. 
-  -EmEnriched pT 15-20: /QCD_Pt-15to20_EMEnriched_TuneCP5_13TeV_pythia8/RunIISummer19UL18RECO-106X_upgrade2018_realistic_v11_L1v1-v1/AODSIM
+   We use officially produced AOD samples from pT 15-170 GeV for fake rate estimation. 
+  - EmEnriched pT 15-20: /QCD_Pt-15to20_EMEnriched_TuneCP5_13TeV_pythia8/RunIISummer19UL18RECO-106X_upgrade2018_realistic_v11_L1v1-v1/AODSIM
 
