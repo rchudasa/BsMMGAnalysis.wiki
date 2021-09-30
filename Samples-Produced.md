@@ -39,10 +39,12 @@
 - For [/Charmonium/Run2018A-12Nov2019_UL2018_rsb-v1/AOD](https://cmsweb.cern.ch/das/request?input=dataset%3D%2FCharmonium%2FRun2018A-12Nov2019_UL2018_rsb-v1%2FAOD&instance=prod/global)
   - _**BsToMuMuGammaNTuplizer**_ `http://se01.indiacms.res.in/dpm/indiacms.res.in/home/cms/store/user/athachay/BsToMuMuGamma/Run2Studies/BsToMuMuGammaNtuples/Charmonium/crab_charmonium2018A_ntuplizer` 
   - _**BMM5 NTuplizer**_ `/eos/cms/store/group/phys_bphys/bmm/bmm5/NanoAOD/516/Charmonium+Run2018A-12Nov2019_UL2018_rsb-v1+MINIAOD`
+  - _**MergedBMMXntuples**_ `/eos/home-a/athachay/workarea/data/BsToMuMuGamma/Run2Studies/MergedNtuples/BsToMuMuGammaNtuples/Charmonium/crab_charmonium2018A_ntuplizer/0000`  ,  `https://se01.indiacms.res.in/dpm/indiacms.res.in/home/cms/store/user/athachay/BsToMuMuGamma/Run2Studies/MergedBMMXntuples/Charmonium/crab_charmonium2018A_ntuplizer/0000/`
 
 ### Run III
 
 - For [BsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_14TeV-pythia8-evtgen](https://dmytro.web.cern.ch/dmytro/cmsprodmon/workflows.php?prep_id=task_TSG-Run3Winter21GS-00096)
   - _**BsToMuMuGammaNTuplizer**_ : `http://se01.indiacms.res.in/dpm/indiacms.res.in/home/cms/store/user/athachay/BsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_14TeV-pythia8-evtgen/`
   - _**BMM5 NTuplizer**_ : `/home/athachay/t3store3/data/store/mc/CMSSW_11_2_2_patch1/BsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_14TeV-pythia8-evtgen/Ntuples/Bmm5`
+  - _**MergedBMMXntuples**_ : `https://se01.indiacms.res.in/dpm/indiacms.res.in/home/cms/store/user/athachay/BsToMuMuGamma/Run3Studies/BsToMuMuG_MuGFilter_SoftQCDnonD_TuneCP5_14TeV-pythia8-evtgen/Run3Winter21DRMiniAOD-FlatPU30to80FEVT_112X_mcRun3_2021_realistic_v16-v1/MergedBMMXNtuples/`
 
