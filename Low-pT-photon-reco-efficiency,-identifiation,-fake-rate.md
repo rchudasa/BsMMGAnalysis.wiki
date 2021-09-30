@@ -26,5 +26,12 @@
   - pT 170-300: /QCD_Pt-170to300_EMEnriched_TuneCP5_13TeV_pythia8/RunIISummer19UL18RECO-106X_upgrade2018_realistic_v11_L1v1-v2/AODSIM
 
     ### Non EmEnriched samples
+  - pT 15-30: /QCD_Pt_15to30_TuneCP5_13TeV_pythia8/RunIISummer19UL18RECO-106X_upgrade2018_realistic_v11_L1v1-v2/AODSIM
+  - pT 30-50: /QCD_Pt_30to50_TuneCP5_13TeV_pythia8/RunIISummer19UL18RECO-106X_upgrade2018_realistic_v11_L1v1_ext1-v2/AODSIM
+  - pT 50-80: /QCD_Pt_50to80_TuneCP5_13TeV_pythia8/RunIISummer19UL18RECO-106X_upgrade2018_realistic_v11_L1v1_ext1-v2/AODSIM
+  - pT 80-120: /QCD_Pt_80to120_TuneCP5_13TeV_pythia8/RunIISummer19UL18RECO-106X_upgrade2018_realistic_v11_L1v1_ext1-v2/AODSIM
+  - pT 120-170: /QCD_Pt_120to170_TuneCP5_13TeV_pythia8/RunIISummer19UL18RECO-106X_upgrade2018_realistic_v11_L1v1_ext1-v2/AODSIM
+  - pT 170-300: /QCD_Pt_170to300_TuneCP5_13TeV_pythia8/RunIISummer19UL18RECO-106X_upgrade2018_realistic_v11_L1v1_ext1-v2/AODSIM
+
  
 
